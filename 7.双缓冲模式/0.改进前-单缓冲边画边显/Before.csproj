@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- 固定 net8.0：安装较新 SDK 的读者也能直接运行 -->
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>DoubleBufferPattern.Step0</RootNamespace>
+    <AssemblyName>Step0-SingleBuffer</AssemblyName>
+  </PropertyGroup>
+
+</Project>
